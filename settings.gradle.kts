@@ -22,8 +22,10 @@ include(":core:common")
 include(":core:model")
 include(":core:domain")
 include(":core:designsystem")
+include(":core:tdlib")
 
 include(":data:fake")
+include(":data:telegram")
 
 include(":feature:bootstrap")
 include(":feature:auth")

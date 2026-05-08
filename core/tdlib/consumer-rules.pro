@@ -1,0 +1,1 @@
+-keep class com.lingbin.telegramtv.core.tdlib.TdJsonNative { *; }
